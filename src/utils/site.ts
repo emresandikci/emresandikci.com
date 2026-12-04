@@ -12,11 +12,11 @@ export const RSS_PATH = '/blog/rss.xml';
 export const GA_ID = 'UA-74837009-2';
 
 export const ROLES = [
-  'Senior Software Engineer',
-  'Engineering Team Lead',
-  'Software Architect',
-  'DevOps & GitOps builder',
-  'Design System maker',
-  'Open source author',
-  'Devoxx4Kids trainer',
+  'Builds web & mobile apps',
+  'Leads engineering teams',
+  'Architects software systems',
+  'Automates infra with GitOps',
+  'Builds design systems',
+  'Writes open source tools',
+  'Teaches kids at Devoxx4Kids',
 ] as const;
