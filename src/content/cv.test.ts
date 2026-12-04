@@ -25,8 +25,9 @@ describe('cv', () => {
     expect(cv.volunteering.map((entry) => entry.id)).not.toContain('kanal-education');
   });
 
-  it('links every open source project to GitHub and npm', () => {
+  it('links every open source project to GitHub, and to npm when published', () => {
     expect(cv.openSource.map(({ github, npm }) => [github, npm])).toEqual([
+      ['https://github.com/emresandikci/heybe', undefined],
       [
         'https://github.com/emresandikci/pocketbase-query',
         'https://www.npmjs.com/package/@emresandikci/pocketbase-query',
