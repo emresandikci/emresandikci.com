@@ -1,3 +1,12 @@
+# [1.8.0](https://github.com/emresandikci/emresandikci.com/compare/v1.7.0...v1.8.0) (2026-12-04)
+
+
+### Features
+
+* **cv:** add heybe to open source projects ([c291276](https://github.com/emresandikci/emresandikci.com/commit/c291276dce08a2f810f7c1effaf50a44c8fda42b))
+* **header:** add a home link to the menu ([f9ff135](https://github.com/emresandikci/emresandikci.com/commit/f9ff1355eb940b846835dc8aca34da7868d0ea9d))
+* **home:** list side projects with heybe and show social links in hero ([4c6f8a4](https://github.com/emresandikci/emresandikci.com/commit/4c6f8a487c28338da19d680d4d107572481c61a8))
+
 # [1.7.0](https://github.com/emresandikci/emresandikci.com/compare/v1.6.0...v1.7.0) (2026-11-19)
 
 
