@@ -233,6 +233,11 @@ export const cv = {
   ] satisfies Entry[] as Entry[],
   openSource: [
     {
+      name: 'Heybe',
+      github: 'https://github.com/emresandikci/heybe',
+      text: 'Open source backend in a single binary, written in TypeScript on Bun: database, auth, file storage, realtime and an admin dashboard.',
+    },
+    {
       name: 'Pocketbase Query',
       github: 'https://github.com/emresandikci/pocketbase-query',
       npm: 'https://www.npmjs.com/package/@emresandikci/pocketbase-query',

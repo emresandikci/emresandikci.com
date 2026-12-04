@@ -14,6 +14,14 @@ export function Header() {
         <Link to="/" aria-label={NAME} className="text-heading transition hover:text-accent">
           <Logo className="size-6" />
         </Link>
+        <Link
+          to="/"
+          className={navLink}
+          activeProps={activeLink}
+          activeOptions={{ exact: true }}
+        >
+          home
+        </Link>
         <Link to="/cv" className={navLink} activeProps={activeLink}>
           work
         </Link>

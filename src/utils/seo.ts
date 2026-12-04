@@ -1,5 +1,5 @@
 import { LANGS, type Lang } from './i18n';
-import { EMAIL, GITHUB_URL, LINKEDIN_URL, NAME, RSS_PATH, SITE_URL, TITLE } from './site';
+import { EMAIL, GITHUB_URL, LINKEDIN_URL, NAME, RSS_PATH, SITE_URL, TITLE, X_URL } from './site';
 
 type PageHeadOptions = {
   title?: string;
@@ -95,6 +95,6 @@ export function personJsonLd() {
     jobTitle: TITLE,
     url: SITE_URL,
     email: `mailto:${EMAIL}`,
-    sameAs: [LINKEDIN_URL, GITHUB_URL],
+    sameAs: [LINKEDIN_URL, GITHUB_URL, X_URL],
   });
 }

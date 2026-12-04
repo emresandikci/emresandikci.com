@@ -103,14 +103,16 @@ function CvPage() {
                 {lib.name}
               </a>
               <span className="text-muted">: {lib.text}</span>{' '}
-              <a
-                href={lib.npm}
-                target="_blank"
-                rel="noreferrer"
-                className="font-mono text-xs text-accent hover:underline"
-              >
-                npm ↗
-              </a>
+              {lib.npm && (
+                <a
+                  href={lib.npm}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-mono text-xs text-accent hover:underline"
+                >
+                  npm ↗
+                </a>
+              )}
             </li>
           ))}
         </ul>
