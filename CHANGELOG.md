@@ -1,3 +1,11 @@
+# [1.9.0](https://github.com/emresandikci/emresandikci.com/compare/v1.8.0...v1.9.0) (2026-12-04)
+
+
+### Features
+
+* **cv:** refresh project images for cinar tech, finedine, kanal education and muhsis ([bc86442](https://github.com/emresandikci/emresandikci.com/commit/bc86442fbc713e6eeab20438bdbc407ca84660c9))
+* **home:** describe abilities instead of titles in the hero typewriter ([ee0e181](https://github.com/emresandikci/emresandikci.com/commit/ee0e1813bb1d11a9bebccc125bf3c1fca7c3fa73))
+
 # [1.8.0](https://github.com/emresandikci/emresandikci.com/compare/v1.7.0...v1.8.0) (2026-12-04)
 
 
